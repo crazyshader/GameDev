@@ -981,6 +981,7 @@
 - [Unity 支持2D的NavMesh寻路工具-NavMeshPlus](https://github.com/h8man/NavMeshPlus)
 - [Unity 游戏中使用OpenAI框架-OpenAI-Unity](https://github.com/srcnalt/OpenAI-Unity)
 - [游戏AI开发工具-ai-game-devtools](https://github.com/Yuan-ManX/ai-game-devtools)
+- [AI 3D模型生成与8,573+ CC0 GLB免费模型库（支持MCP/API/Blender）-Mint Modeler](https://mint.gg/)
 - [Unity 类似特斯拉Model Y的汽车自动导航寻路系统-Self-driving-vehicle](https://github.com/Habrador/Self-driving-vehicle)
 - [Unity ORCA / RVO2动态和静态避障实现 — com.nebukam.orca](https://github.com/Nebukam/com.nebukam.orca)
 - [C# 的导航网格工具集-DotRecast](https://github.com/ikpil/DotRecast?)
